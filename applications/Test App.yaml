@@ -1,0 +1,27 @@
+data: {}
+settings:
+    terraform:
+        version: "1.2"
+    aws:
+        accountid: null
+        region: null
+        profile: null
+    kubernetes:
+        version: null
+    helm:
+        version: null
+    policies:
+        version: null
+environments:
+    Development:
+        url: https://github.com/bmallen-xs/Example-Deployments
+        ref: main
+        file: environments/Development.yaml
+    Production:
+        url: https://github.com/bmallen-xs/Example-Deployments
+        ref: main
+        file: environments/Production.yaml
+    Staging:
+        url: https://github.com/bmallen-xs/Example-Deployments
+        ref: main
+        file: environments/Staging.yaml

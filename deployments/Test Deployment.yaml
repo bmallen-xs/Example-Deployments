@@ -1,0 +1,32 @@
+data:
+    B: bar
+settings:
+    terraform:
+        version: 1.13.3
+    aws:
+        accountid: null
+        region: null
+        profile: null
+    kubernetes:
+        version: null
+    helm:
+        version: null
+    policies:
+        version: null
+type: terraform
+config:
+    auto_backend: true
+    clone:
+        - Dst: r1
+          Ref: main
+          URL: https://github.com/bmallen-xs/Example-Terraform
+    dir: r1
+    tfvars:
+        - Dst: ""
+          File: vars/dev.tfvars
+          Ref: main
+          URL: https://github.com/bmallen-xs/Example-Terraform-Extra
+        - Dst: ""
+          File: vars/common.tfvars
+          Ref: main
+          URL: https://github.com/bmallen-xs/Example-Terraform-Extra

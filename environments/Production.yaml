@@ -1,0 +1,16 @@
+data:
+    A: f00
+settings:
+    terraform:
+        version: 1.13.3
+    aws:
+        accountid: null
+        region: us-east-1
+        profile: prod
+    kubernetes:
+        version: null
+    helm:
+        version: v3.19.0
+    policies:
+        version: null
+deployments: {}

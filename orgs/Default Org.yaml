@@ -1,0 +1,23 @@
+data:
+    A: foo
+    B: bar
+settings:
+    terraform:
+        version: 1.13.3
+    aws:
+        accountid: null
+        region: us-east-1
+        profile: null
+    kubernetes:
+        version: null
+    helm:
+        version: null
+    policies:
+        version: null
+applications:
+    Test App:
+        url: https://github.com/bmallen-xs/Example-Deployments
+        ref: main
+        file: applications/Test App.yaml
+gitservers: []
+dockerregistries: []

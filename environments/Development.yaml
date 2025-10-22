@@ -1,0 +1,20 @@
+data:
+    A: f00
+settings:
+    terraform:
+        version: 1.13.3
+    aws:
+        accountid: null
+        region: us-east-1
+        profile: dev
+    kubernetes:
+        version: null
+    helm:
+        version: v3.19.0
+    policies:
+        version: null
+deployments:
+    Test Deployment:
+        url: https://github.com/bmallen-xs/Example-Deployments
+        ref: main
+        file: deployments/Test Deployment.yaml
